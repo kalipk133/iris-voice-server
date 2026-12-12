@@ -1,5 +1,5 @@
 flask
 flask-cors
-TTS
+coqui-tts
 torch
 torchaudio
