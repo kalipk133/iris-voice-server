@@ -3,3 +3,4 @@ flask-cors
 coqui-tts[codec]
 torch
 torchaudio
+six
